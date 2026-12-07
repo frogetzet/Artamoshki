@@ -137,6 +137,7 @@ function initReviewsSystem() {
             const nameInput = document.getElementById('authorNameInput');
             const productInput = document.getElementById('productOrderedInput');
             const messageInput = document.getElementById('reviewMessageInput');
+            const consentCheck = document.getElementById('privacyConsentCheck');
 
             const authorName = nameInput.value.trim();
             const productTitle = productInput.value.trim() || 'Парная продукция хозяйства';
@@ -144,6 +145,11 @@ function initReviewsSystem() {
 
             if (!authorName || !messageText) {
                 showToastNotification('Пожалуйста, заполните имя и напишите отзыв');
+                return;
+            }
+
+            if (consentCheck && !consentCheck.checked) {
+                showToastNotification('Пожалуйста, подтвердите согласие с политикой конфиденциальности');
                 return;
             }
 

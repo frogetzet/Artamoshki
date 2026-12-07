@@ -55,12 +55,10 @@
     }
     </script>
 
-    <!-- Стили и иконки -->
+    <!-- Стили и иконки (локально, без внешних запросов к зарубежным CDN) -->
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap">
+    <link rel="stylesheet" href="assets/fa/css/all.min.css">
+    <link rel="stylesheet" href="assets/fonts.css">
     <link rel="stylesheet" href="premium.css">
 </head>
 
@@ -952,13 +950,17 @@
                                 required></textarea>
                         </div>
 
+                        <div class="form-consent-row">
+                            <label class="consent-checkbox-label">
+                                <input type="checkbox" id="privacyConsentCheck" required>
+                                <span>Я ознакомлен(а) и согласен(на) с <a href="privacy.html">политикой конфиденциальности</a> <span class="required-mark">*</span></span>
+                            </label>
+                        </div>
+
                         <div class="form-submit-centered">
                             <button type="submit" class="btn-publish-feedback">
                                 <i class="fa-solid fa-paper-plane"></i> Опубликовать мой отзыв
                             </button>
-                            <p class="form-privacy-note">
-                                Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.
-                            </p>
                         </div>
 
                     </form>
